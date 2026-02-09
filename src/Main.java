@@ -12,4 +12,8 @@ public class main {
     int intModulo = intOperandA % intOperandB
     int Quotionet = intOperandA / intOperandB
 
-    System.out.println("The sum of ") + intopera
+    System.out.println("The sum of ") + intOp
+    System.out.println("The sum of ") + intOp
+
+    System.out.println("The sum of ") + intOp
+
